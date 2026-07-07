@@ -3,6 +3,4 @@ Exploratory Data Analysis (EDA) on sales data using Pandas, including data clean
 
 **Libraries Required**
 
-pandas
-numpy
-matplotlib
+pandas,numpy,matplotlib
